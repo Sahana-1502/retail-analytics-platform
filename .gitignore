@@ -1,0 +1,15 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python specific files
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Ignore Node specific files
+frontend/node_modules/
+frontend/dist/
+
+# Ignore Environment Variables
+.env
+.env.local

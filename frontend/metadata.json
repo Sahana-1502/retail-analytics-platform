@@ -1,0 +1,9 @@
+
+{
+  "name": "Enterprise Retail Analytics Platform",
+  "description": "A comprehensive data science portfolio project featuring PySpark processing, ML-driven customer segmentation, sales forecasting, and a Gemini-powered GenAI data agent.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
